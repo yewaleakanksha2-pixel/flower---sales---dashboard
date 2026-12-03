@@ -38,3 +38,15 @@ This project focuses on analyzing flower sales data using Power BI to identify s
 👩‍💻 Author
 
 Aspiring Data Analyst | Data Analyst Fresher
+
+
+### 📊 Key Learnings
+
+- Improved data analysis and visualization skills.
+- Identified top-performing flowers and sales trends.
+- Analyzed city-wise and monthly sales performance.
+- Gained practical experience with Power BI dashboards.
+
+### 👩‍💻 Author
+
+Aspiring Data Analyst | Data Analyst Fresher
