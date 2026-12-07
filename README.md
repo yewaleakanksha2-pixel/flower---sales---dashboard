@@ -34,3 +34,7 @@ An interactive Flower Sales Dashboard developed using Power BI to analyze sales 
 ⭐ Thank you for visiting my project!
 
 ![Flower Sales Dashboard](flower-sales-dashboard.jpeg)
+
+## 📸 Dashboard Preview
+
+![Flower Sales Dashboard](flower-sales-dashboard.jpeg)
